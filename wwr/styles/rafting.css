@@ -705,13 +705,88 @@ footer p {
         gap: 10px;
     }
 
+    /* =====================================
+       ROBOFORGE HISTORY SECTION - DARK THEME
+       ===================================== */
+
+    body {
+        background-color: #071525;
+        color: #eaf3fb;
+    }
+
     .history {
-        grid-template-columns: 1fr 1fr;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 65px clamp(25px, 7vw, 110px);
+        background: linear-gradient(135deg, #0b1d30, #102940);
+        color: #eaf3fb;
+        border-radius: 0;
+        border-top: 1px solid rgba(104, 225, 239, 0.2);
+        border-bottom: 1px solid rgba(104, 225, 239, 0.2);
+    }
+
+    .history h2 {
+        width: 100%;
+        margin-bottom: 45px;
+        text-align: center;
+        font-size: clamp(2rem, 4vw, 2.8rem);
+        color: #68e1ef;
+        font-family: var(--heading-font);
+    }
+
+    .history h3 {
+        width: 100%;
+        margin: 0 auto 35px;
+        text-align: center;
+        color: #ffffff;
+        font-size: clamp(1.6rem, 3vw, 2.5rem);
+        line-height: 1.3;
+    }
+
+    .history p {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto 22px;
+        color: #c5d5e3;
+        font-size: 1.08rem;
+        line-height: 2;
+        text-align: justify;
     }
 
     .history img {
-        grid-column: 1 / -1;
-        grid-row: 3;
+        display: block;
+        width: 100%;
+        max-width: 850px;
+        height: 380px;
+        margin: 35px auto;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 1px solid rgba(104, 225, 239, 0.25);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Responsive layout */
+
+    @media screen and (max-width: 600px) {
+        .history {
+            padding: 40px 22px;
+        }
+
+        .history h2 {
+            margin-bottom: 30px;
+        }
+
+        .history p {
+            font-size: 1rem;
+            line-height: 1.8;
+            text-align: left;
+        }
+
+        .history img {
+            height: 240px;
+        }
     }
 
     .adventure-gallery {
