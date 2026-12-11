@@ -880,3 +880,606 @@ footer p {
         padding: 20px 15px;
     }
 }
+
+/* =========================================================
+   ROBOFORGE ABOUT PAGE REDESIGN
+   These rules are scoped to .about-page so the other pages
+   can continue using their existing styles.
+   ========================================================= */
+.about-page {
+    --rf-bg: #071525;
+    --rf-panel: #0d2034;
+    --rf-panel-light: #102940;
+    --rf-text: #eaf3fb;
+    --rf-muted: #a9bbca;
+    --rf-blue: #22b8e6;
+    --rf-cyan: #68e1ef;
+    --rf-line: rgba(160, 193, 215, .17);
+    background: var(--rf-bg);
+    color: var(--rf-text);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.about-page header,
+.about-page main,
+.about-page footer {
+    width: 100%;
+    max-width: none;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    color: var(--rf-text);
+    line-height: 1.12;
+}
+
+.about-page p {
+    color: var(--rf-muted);
+}
+
+.about-page .site-header {
+    min-height: 88px;
+    padding: 14px clamp(20px, 6vw, 88px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+    background: #081827;
+    border-bottom: 1px solid var(--rf-line);
+}
+
+.about-page .brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--rf-text);
+    text-decoration: none;
+}
+
+.about-page .brand .logo {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.about-page .brand-name {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: .12em;
+    line-height: 1.2;
+}
+
+.about-page .brand-name span {
+    display: block;
+    margin-top: 5px;
+    color: var(--rf-cyan);
+    font-size: .65rem;
+    letter-spacing: .24em;
+}
+
+.about-page header nav ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+.about-page header nav a {
+    padding: 10px 16px;
+    border-radius: 7px;
+    color: #c8d7e3;
+    font-size: .94rem;
+    font-weight: 650;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease;
+}
+
+.about-page header nav a:hover,
+.about-page header nav a[aria-current="page"] {
+    color: #fff;
+    background: rgba(34, 184, 230, .13);
+}
+
+.about-page .rf-hero {
+    position: relative;
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #0b2034;
+}
+
+.about-page .rf-hero-image,
+.about-page .rf-hero-shade {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.about-page .rf-hero-image {
+    z-index: -2;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+.about-page .rf-hero-shade {
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(4, 15, 27, .96) 0%, rgba(4, 15, 27, .78) 48%, rgba(4, 15, 27, .22) 100%),
+        linear-gradient(0deg, rgba(4, 15, 27, .45), transparent 55%);
+}
+
+.about-page .rf-hero-content {
+    width: min(1180px, 100%);
+    margin: 0 auto;
+    padding: 100px 28px 120px;
+}
+
+.about-page .eyebrow {
+    margin-bottom: 16px;
+    color: var(--rf-cyan);
+    font-size: .74rem;
+    font-weight: 800;
+    letter-spacing: .2em;
+}
+
+.about-page .rf-hero h1 {
+    max-width: 760px;
+    margin-bottom: 22px;
+    font-size: clamp(3rem, 7vw, 5.7rem);
+    font-weight: 850;
+    letter-spacing: -.055em;
+}
+
+.about-page .rf-hero h1 span {
+    color: var(--rf-cyan);
+}
+
+.about-page .rf-hero-content > p:not(.eyebrow) {
+    max-width: 590px;
+    color: #e0eaf2;
+    font-size: clamp(1.05rem, 2vw, 1.22rem);
+}
+
+.about-page .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.about-page .rf-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 49px;
+    padding: 13px 22px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-weight: 750;
+    text-decoration: none;
+    transition: transform .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.about-page .rf-button:hover {
+    transform: translateY(-2px);
+}
+
+.about-page .rf-button-primary {
+    background: var(--rf-blue);
+    color: #041521;
+}
+
+.about-page .rf-button-primary:hover {
+    background: #64d5f2;
+}
+
+.about-page .rf-button-ghost {
+    border-color: rgba(255, 255, 255, .45);
+    color: #fff;
+    background: rgba(8, 24, 39, .28);
+}
+
+.about-page .rf-button-ghost:hover {
+    border-color: var(--rf-cyan);
+    background: rgba(34, 184, 230, .12);
+}
+
+.about-page .hero-tag {
+    position: absolute;
+    right: clamp(20px, 6vw, 88px);
+    bottom: 26px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #dceaf3;
+    font-size: .84rem;
+    letter-spacing: .04em;
+}
+
+.about-page .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--rf-cyan);
+    box-shadow: 0 0 14px var(--rf-cyan);
+}
+
+.about-page .rf-container {
+    width: min(1180px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.about-page .mission-section {
+    display: grid;
+    grid-template-columns: 1fr .9fr;
+    align-items: center;
+    gap: clamp(35px, 7vw, 90px);
+    padding-block: 105px;
+}
+
+.about-page .mission-copy h2,
+.about-page .story-copy h2,
+.about-page .section-heading h2,
+.about-page .closing-inner h2 {
+    margin-bottom: 22px;
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    letter-spacing: -.04em;
+}
+
+.about-page .mission-copy > p:last-child,
+.about-page .story-copy p {
+    font-size: 1.02rem;
+    line-height: 1.9;
+}
+
+.about-page .mission-image-wrap {
+    position: relative;
+    min-height: 350px;
+}
+
+.about-page .mission-image-wrap > img {
+    width: 100%;
+    height: 390px;
+    display: block;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid var(--rf-line);
+}
+
+.about-page .image-caption {
+    position: absolute;
+    right: -18px;
+    bottom: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    max-width: 260px;
+    padding: 17px 20px;
+    border: 1px solid rgba(104, 225, 239, .28);
+    border-radius: 10px;
+    background: #102940;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .28);
+}
+
+.about-page .image-caption strong {
+    color: #fff;
+}
+
+.about-page .image-caption span {
+    color: var(--rf-muted);
+    font-size: .82rem;
+}
+
+.about-page .story-section {
+    padding-block: 100px;
+    background: #0a1b2c;
+    border-top: 1px solid var(--rf-line);
+    border-bottom: 1px solid var(--rf-line);
+}
+
+.about-page .story-grid {
+    display: grid;
+    grid-template-columns: .92fr 1.08fr;
+    align-items: center;
+    gap: clamp(40px, 7vw, 90px);
+}
+
+.about-page .story-image {
+    position: relative;
+}
+
+.about-page .story-image img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.about-page .image-kicker {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    padding: 8px 13px;
+    border: 1px solid rgba(104, 225, 239, .35);
+    border-radius: 5px;
+    color: #fff;
+    background: rgba(7, 21, 37, .82);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .15em;
+}
+
+.about-page .story-copy h3 {
+    margin: 28px 0 10px;
+    color: var(--rf-cyan);
+    font-size: 1.25rem;
+}
+
+.about-page .story-copy p {
+    margin-bottom: 15px;
+}
+
+.about-page .courses-section {
+    padding-block: 105px;
+}
+
+.about-page .section-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.about-page .section-heading > p:last-child {
+    font-size: 1rem;
+}
+
+.about-page .courses-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.about-page .course-card {
+    overflow: hidden;
+    margin: 0;
+    border: 1px solid var(--rf-line);
+    border-radius: 12px;
+    background: var(--rf-panel);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .16);
+    transition: transform .22s ease, border-color .22s ease;
+}
+
+.about-page .course-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(104, 225, 239, .55);
+}
+
+.about-page .course-card img {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+}
+
+.about-page .course-card figcaption {
+    padding: 22px;
+}
+
+.about-page .course-card figcaption span {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--rf-cyan);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+
+.about-page .course-card figcaption strong {
+    display: block;
+    margin-bottom: 9px;
+    color: #f3f8fc;
+    font-size: 1.12rem;
+}
+
+.about-page .course-card figcaption p {
+    margin: 0;
+    font-size: .92rem;
+    line-height: 1.7;
+}
+
+.about-page .closing-cta {
+    padding-block: 65px;
+    background: linear-gradient(110deg, #0d2c43, #0b1b2b);
+    border-top: 1px solid var(--rf-line);
+}
+
+.about-page .closing-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.about-page .closing-inner h2 {
+    margin-bottom: 10px;
+}
+
+.about-page .closing-inner p:last-child {
+    margin: 0;
+}
+
+.about-page .rf-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 28px clamp(20px, 6vw, 88px);
+    background: #050f1a;
+    border-top: 1px solid var(--rf-line);
+}
+
+.about-page .rf-footer p {
+    margin: 0;
+    color: #a9bbca;
+    font-size: .88rem;
+}
+
+.about-page .rf-footer p span {
+    color: var(--rf-cyan);
+    padding-inline: 5px;
+}
+
+.about-page .socialmedia {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.about-page .socialmedia a {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border: 1px solid var(--rf-line);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .04);
+}
+
+.about-page .socialmedia img {
+    width: 19px;
+    height: 19px;
+    object-fit: contain;
+}
+
+.about-page a:focus-visible {
+    outline: 3px solid var(--rf-cyan);
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .about-page .site-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .about-page .mission-section,
+    .about-page .story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-page .mission-section {
+        padding-block: 75px;
+    }
+
+    .about-page .mission-image-wrap {
+        max-width: 650px;
+    }
+
+    .about-page .story-image img {
+        height: 390px;
+    }
+
+    .about-page .courses-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .about-page .site-header {
+        padding: 15px;
+    }
+
+    .about-page header nav ul {
+        gap: 2px;
+    }
+
+    .about-page header nav a {
+        padding: 8px 10px;
+        font-size: .85rem;
+    }
+
+    .about-page .rf-hero {
+        min-height: 570px;
+    }
+
+    .about-page .rf-hero-content {
+        padding: 75px 23px 115px;
+    }
+
+    .about-page .rf-hero h1 {
+        font-size: clamp(2.8rem, 14vw, 4rem);
+    }
+
+    .about-page .hero-tag {
+        right: 20px;
+        left: 20px;
+        font-size: .75rem;
+    }
+
+    .about-page .rf-container {
+        width: min(100% - 36px, 1180px);
+    }
+
+    .about-page .mission-section,
+    .about-page .story-section,
+    .about-page .courses-section {
+        padding-block: 65px;
+    }
+
+    .about-page .mission-image-wrap {
+        min-height: 290px;
+    }
+
+    .about-page .mission-image-wrap > img {
+        height: 300px;
+    }
+
+    .about-page .image-caption {
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .about-page .story-image img {
+        height: 300px;
+    }
+
+    .about-page .courses-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .about-page .course-card img {
+        height: 220px;
+    }
+
+    .about-page .closing-inner,
+    .about-page .rf-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-page .rf-footer {
+        padding: 25px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-page *,
+    .about-page *::before,
+    .about-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
