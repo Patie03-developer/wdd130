@@ -165,7 +165,7 @@ header nav a:hover {
     border-radius: 8px;
 }
 
-.adventures {
+.courses {
     width: 100%;
     margin: 40px 0;
     padding: 30px;
@@ -173,19 +173,19 @@ header nav a:hover {
     border-radius: 10px;
 }
 
-.adventures h2 {
+.courses h2 {
     text-align: center;
     margin-bottom: 30px;
     font-size: 2rem;
 }
 
-.adventure-gallery {
+.courses-gallery {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 18px;
 }
 
-.adventure-gallery figure {
+.courses-gallery figure {
     margin: 0;
     padding: 0;
     overflow: hidden;
@@ -195,14 +195,14 @@ header nav a:hover {
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
 }
 
-.adventure-gallery img {
+.courses-gallery img {
     display: block;
     width: 100%;
     height: 160px;
     object-fit: cover;
 }
 
-.adventure-gallery figcaption {
+.courses-gallery figcaption {
     padding: 12px 8px;
     font-size: 14px;
     font-weight: bold;
