@@ -7,16 +7,22 @@
 /* 1. GLOBAL STYLES */
 
 :root {
-    --background: #071321;
-    --dark: #0b1d30;
-    --panel: #102940;
-    --panel-light: #173b55;
-    --cyan: #63d9ed;
-    --blue: #159bc7;
-    --white: #f3f8fc;
-    --text: #c5d5e3;
-    --orange: #f0a35e;
-    --border: rgba(99, 217, 237, 0.2);
+    --primary-color: #D4AF37;
+    --secondary-color: #080808;
+    --accent1-color: #FFFFFF;
+    --accent2-color: #F28C28;
+
+    --background: #080808;
+    --dark: #0B0B0B;
+    --panel: #151515;
+    --panel-light: #242424;
+    --text: #F2F2F2;
+    --white: #FFFFFF;
+    --cyan: #D4AF37;
+    --border: rgba(212, 175, 55, 0.3);
+
+    --heading-font: Georgia, "Times New Roman", serif;
+    --body-font: Arial, Helvetica, sans-serif;
 }
 
 * {
@@ -280,9 +286,10 @@ section.Courses.Available {
 }
 
 .courses-gallery img {
+    display: block;
     width: 100%;
-    height: 190px;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
 }
 
 .courses-gallery figcaption {
@@ -977,4 +984,3021 @@ header nav a {
 header nav a:hover {
     background: #e8f7fb;
     color: #078bb5;
+}
+
+/* =========================================
+   ROBOFORGE TECHNOLOGIES — COLOR UPDATES ONLY
+   Original layout and styling remain unchanged
+   ========================================= */
+
+/* Main page */
+body {
+    background-color: #071525;
+    color: #eaf3fb;
+}
+
+/* Headings and text */
+h1,
+h2,
+h3 {
+    color: #f3f8fc;
+}
+
+p {
+    color: #c5d5e3;
+}
+
+/* Keep the logo/header area WHITE */
+header {
+    background-color: #ffffff;
+}
+
+header nav a {
+    color: #102940;
+}
+
+header nav a:hover {
+    color: #087fa8;
+}
+
+/* Hero */
+.hero h1 {
+    color: #ffffff;
+    background-color: rgba(5, 15, 26, 0.88);
+}
+
+.hero article {
+    background-color: rgba(9, 32, 52, 0.94);
+    color: #ffffff;
+}
+
+.hero article p {
+    color: #ffffff;
+}
+
+/* History */
+.history {
+    background-color: #0d2034;
+    color: #eaf3fb;
+}
+
+.history h2,
+.history h3 {
+    color: #68e1ef;
+}
+
+.history p {
+    color: #c5d5e3;
+}
+
+/* Courses */
+.courses {
+    background-color: #0d2034;
+}
+
+.courses h2 {
+    color: #68e1ef;
+}
+
+.courses-gallery figure {
+    background-color: #102940;
+}
+
+.courses-gallery figcaption {
+    color: #f3f8fc;
+}
+
+/* Home page */
+.hero-message {
+    background: rgba(5, 15, 26, 0.88);
+    color: #ffffff;
+}
+
+.home-content {
+    background-color: #0d2034;
+}
+
+.home-content h3 {
+    color: #68e1ef;
+}
+
+.home-content p {
+    color: #c5d5e3;
+}
+
+.home-newsletter {
+    background-color: #0d2034;
+}
+
+.home-intro h2,
+.home-newsletter h2 {
+    color: #68e1ef;
+}
+
+.newsletter-form input {
+    background-color: #102940;
+    color: #ffffff;
+    border-color: #345067;
+}
+
+.newsletter-form button {
+    background-color: #22b8e6;
+    color: #071525;
+}
+
+/* Buttons */
+.cta-button {
+    background-color: #22b8e6;
+    color: #071525;
+}
+
+.cta-button:hover {
+    background-color: #68e1ef;
+}
+
+/* Trips */
+.trips-cta,
+.trip-booking {
+    background-color: #0d2034;
+}
+
+.trip-card {
+    background-color: #0d2034;
+}
+
+.trip-card-content h3 {
+    color: #68e1ef;
+}
+
+.trip-card-content p,
+.trip-card-content ul {
+    color: #c5d5e3;
+}
+
+.trip-card-content .trip-price {
+    background-color: #123b55;
+    color: #68e1ef;
+}
+
+.trip-table-section {
+    background-color: #0d2034;
+}
+
+.trip-table {
+    background-color: #102940;
+}
+
+.trip-table th {
+    background-color: #123b55;
+    color: #ffffff;
+    border-color: #345067;
+}
+
+.trip-table td {
+    color: #eaf3fb;
+    border-color: #345067;
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: #0b1d30;
+}
+
+/* Contact page */
+.contact-page > h1 {
+    background-color: #0d2034;
+    color: #68e1ef;
+}
+
+.contact-details {
+    background-color: #0d2034;
+}
+
+.contact-details h3 {
+    color: #68e1ef;
+}
+
+.contact-details p {
+    color: #c5d5e3;
+}
+
+.employee-gallery figure {
+    background-color: #0d2034;
+}
+
+.employee-gallery figcaption {
+    color: #c5d5e3;
+}
+
+.employee-gallery figcaption strong {
+    color: #68e1ef;
+}
+
+.contact-form-section {
+    background-color: #0d2034;
+}
+
+.form-item label,
+.contact-form legend {
+    color: #ffffff;
+}
+
+.form-item input,
+.form-item textarea {
+    background-color: #071525;
+    color: #ffffff;
+    border-color: #345067;
+}
+
+.contact-form fieldset {
+    border-color: #345067;
+}
+
+.contact-form button {
+    background-color: #22b8e6;
+    color: #071525;
+}
+
+.contact-form button:hover {
+    background-color: #68e1ef;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    accent-color: #22b8e6;
+}
+
+/* Footer */
+footer {
+    background-color: #050f1a;
+    color: #ffffff;
+    border-top-color: #22b8e6;
+}
+
+footer p {
+    color: #eaf3fb;
+}
+
+/* About page header remains white */
+.about-page header,
+.about-page .site-header {
+    background-color: #ffffff;
+}
+
+.about-page header nav a {
+    color: #102940;
+}
+
+.about-page header nav a:hover,
+.about-page header nav a[aria-current="page"] {
+    color: #087fa8;
+    background-color: #e8f7fb;
+}
+
+/* =========================================
+   ROBOFORGE TECHNOLOGIES
+   GOLD, BLACK AND WHITE COLOUR THEME
+   ========================================= */
+
+/* Main background and text */
+body {
+    background: #080808;
+    color: #FFFFFF;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: #FFFFFF;
+}
+
+p {
+    color: #F2F2F2;
+}
+
+a {
+    color: #D4AF37;
+}
+
+a:hover {
+    color: #F28C28;
+}
+
+/* Header — keep the logo area WHITE */
+header {
+    background: #FFFFFF;
+    border-bottom: 3px solid #D4AF37;
+}
+
+header .logo {
+    background: #FFFFFF;
+}
+
+header nav a {
+    color: #111111;
+}
+
+header nav a:hover {
+    background: #FFF5D6;
+    color: #B8860B;
+}
+
+/* Hero */
+.hero {
+    background: #080808;
+}
+
+.hero::after {
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, 0.95),
+            rgba(0, 0, 0, 0.45));
+}
+
+.hero h1 {
+    background: rgba(0, 0, 0, 0.88);
+    color: #FFFFFF;
+}
+
+.hero article {
+    background: rgba(15, 15, 15, 0.95);
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.hero article p {
+    color: #FFFFFF;
+}
+
+/* History */
+.history {
+    background: linear-gradient(135deg, #080808, #191919);
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.history h2 {
+    color: #D4AF37;
+}
+
+.history h2 + h2 {
+    color: #FFFFFF;
+}
+
+.history p {
+    color: #EEEEEE;
+}
+
+/* Courses */
+.Courses,
+.Available,
+section.Courses.Available {
+    background: #080808;
+}
+
+.Courses h2,
+.Available h2 {
+    color: #D4AF37;
+}
+
+.courses-gallery figure {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.courses-gallery figure:hover {
+    border-color: #D4AF37;
+}
+
+.courses-gallery figcaption {
+    color: #FFFFFF;
+}
+
+/* Home page */
+.home-hero {
+    background: #080808;
+}
+
+.hero-message {
+    background: rgba(0, 0, 0, 0.92);
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.hero-message h1 {
+    color: #FFFFFF;
+}
+
+.hero-message p {
+    color: #EEEEEE;
+}
+
+.cta-button {
+    background: #D4AF37;
+    color: #080808;
+}
+
+.cta-button:hover {
+    background: #F28C28;
+    color: #080808;
+}
+
+.home-intro h2,
+.home-newsletter h2 {
+    color: #D4AF37;
+}
+
+.home-content,
+.home-newsletter {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.home-content h3 {
+    color: #D4AF37;
+}
+
+.home-content p {
+    color: #EEEEEE;
+}
+
+/* Trips */
+.trips-cta,
+.trip-booking,
+.trip-table-section {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.trips-page > h1,
+.trips-cta h2,
+.trip-booking h2,
+.trip-table-section h2,
+.trip-list > h2 {
+    color: #D4AF37;
+}
+
+.trip-card {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.trip-card:hover {
+    border-color: #D4AF37;
+}
+
+.trip-card-content h3 {
+    color: #D4AF37;
+}
+
+.trip-card-content p,
+.trip-card-content ul {
+    color: #EEEEEE;
+}
+
+.trip-card-content .trip-price {
+    background: #292216;
+    color: #D4AF37;
+}
+
+.trip-table th {
+    background: #D4AF37;
+    color: #080808;
+    border-color: #80651D;
+}
+
+.trip-table td {
+    background: #151515;
+    color: #FFFFFF;
+    border-color: #555555;
+}
+
+.trip-table tr:nth-child(even) {
+    background: #202020;
+}
+
+/* Contact page */
+.contact-page > h1 {
+    background: #151515;
+    color: #D4AF37;
+}
+
+.company-info h2,
+.employees h2,
+.contact-form-section h2 {
+    color: #D4AF37;
+}
+
+.contact-details {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.contact-details h3 {
+    color: #D4AF37;
+}
+
+.employee-gallery figure {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.employee-gallery figcaption {
+    color: #EEEEEE;
+}
+
+.employee-gallery figcaption strong {
+    color: #D4AF37;
+}
+
+.contact-form-section {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.form-item label,
+.contact-form legend {
+    color: #FFFFFF;
+}
+
+.form-item input,
+.form-item textarea {
+    background: #080808;
+    color: #FFFFFF;
+    border-color: #80651D;
+}
+
+.form-item input::placeholder,
+.form-item textarea::placeholder {
+    color: #AAAAAA;
+}
+
+.contact-form fieldset {
+    border-color: #80651D;
+}
+
+.contact-form fieldset label {
+    color: #EEEEEE;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    accent-color: #D4AF37;
+}
+
+.contact-form button {
+    background: #D4AF37;
+    color: #080808;
+}
+
+.contact-form button:hover {
+    background: #F28C28;
+    color: #080808;
+}
+
+/* Adventure gallery */
+.adventure-gallery img {
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+/* Footer */
+footer {
+    background: #000000;
+    border-top: 2px solid #D4AF37;
+}
+
+footer p {
+    color: #FFFFFF;
+}
+
+.socialmedia a {
+    background: #151515;
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.socialmedia a:hover {
+    border-color: #D4AF37;
+}
+
+/* Accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline-color: #D4AF37;
+}
+
+/* ROBOFORGE TECHNOLOGIES BRAND NAME — GOLD */
+header h1,
+header .site-title,
+header .logo-text {
+    color: #D4AF37 !important;
+}
+
+/* MAKE HERO TITLE GOLD */
+.hero h1 {
+    color: #D4AF37 !important;
+}
+
+/* MAKE FOOTER SOCIAL MEDIA ICONS WHITE */
+footer a[href*="facebook"],
+footer a[href*="instagram"],
+footer a[href*="twitter"],
+footer a[href*="x.com"],
+footer .social-links a,
+footer .social-media a,
+footer .social-icons a {
+    color: #FFFFFF !important;
+}
+
+footer a[href*="facebook"] svg,
+footer a[href*="instagram"] svg,
+footer a[href*="twitter"] svg,
+footer a[href*="x.com"] svg,
+footer .social-links svg,
+footer .social-media svg,
+footer .social-icons svg {
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+}
+
+footer a[href*="facebook"] img,
+footer a[href*="instagram"] img,
+footer a[href*="twitter"] img,
+footer a[href*="x.com"] img,
+footer .social-links img,
+footer .social-media img,
+footer .social-icons img {
+    filter: brightness(0) invert(1);
+}
+
+/* ROBOFORGE LOGO SIZE FIX */
+header img {
+    width: 180px !important;
+    height: auto !important;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* REMOVE SOLID BLACK BACKGROUND FROM HERO TITLE */
+.hero h1 {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    color: #D4AF37 !important;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+/* LIGHTER HERO BACKGROUND — KEEP GOLD BRANDING */
+.hero {
+    background-color: transparent !important;
+}
+
+.hero::before {
+    background: rgba(0, 0, 0, 0.15) !important;
+}
+
+.hero h1 {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #D4AF37 !important;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.75);
+}
+
+/* MAKE MISSION PANEL LIGHTER */
+.mission,
+.mission-box {
+    background: rgba(15, 15, 15, 0.72) !important;
+}
+
+/* HISTORY IMAGE — PREVENT HEAD CROPPING */
+.history {
+    background-position: center top !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* If the history image is an actual img element */
+.history img {
+    object-fit: contain !important;
+    object-position: center top !important;
+}
+
+/* ROBOFORGE HISTORY IMAGE — REMOVE BLACK SIDE GAPS */
+
+/* Let the image frame expand naturally */
+.history-image,
+.history-image-container,
+.history figure {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    overflow: hidden;
+}
+
+/* Make the history image fill the frame */
+.history img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+    margin: 0 auto !important;
+}
+
+/* =========================================
+   ROBOFORGE — MEET OUR FOUNDER ALIGNMENT FIX
+   ========================================= */
+
+/* Centre the founder section */
+.employees {
+    width: 100%;
+    max-width: 1300px;
+    margin: 30px auto;
+}
+
+/* Centre the heading */
+.employees h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #D4AF37;
+}
+
+/* Centre gallery contents */
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: center;
+    align-items: start;
+    width: 100%;
+    gap: 25px;
+}
+
+/* Give founder card a professional width */
+.employee-gallery figure {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* When there is only one founder, centre the card */
+.employee-gallery figure:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
+/* Preserve image proportions and prevent overflow */
+.employee-gallery img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+/* Tablet */
+@media screen and (max-width: 1000px) {
+    .employee-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 760px) {
+    .employee-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-gallery figure {
+        max-width: 420px;
+    }
+
+    .employee-gallery img {
+        height: 280px;
+    }
+}
+
+/* ============================================
+   ROBOFORGE TECHNOLOGIES
+   FOUNDER PROFILE PAGE
+   BLACK, GOLD AND WHITE CORPORATE DESIGN
+   ============================================ */
+
+/* Clickable founder photograph */
+
+.founder-image-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.founder-image-link img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.founder-image-link:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.founder-read-more {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 9px 18px;
+    border: 1px solid #D4AF37;
+    border-radius: 6px;
+    color: #D4AF37;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.founder-read-more:hover {
+    background: #D4AF37;
+    color: #080808;
+}
+
+/* Main founder page */
+
+.founder-page {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 50px 30px;
+    color: #FFFFFF;
+}
+
+/* Founder introduction */
+
+.founder-hero {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 45px;
+    padding: 40px;
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+.founder-hero-image img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 2px solid #D4AF37;
+}
+
+.founder-label {
+    color: #D4AF37;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+}
+
+.founder-hero-content h1 {
+    color: #D4AF37;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 12px;
+}
+
+.founder-hero-content h2 {
+    color: #FFFFFF;
+    font-size: 1.35rem;
+    margin-bottom: 15px;
+}
+
+.founder-hero-content > p {
+    color: #DDDDDD;
+    line-height: 1.9;
+}
+
+.founder-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 25px;
+    background: #D4AF37;
+    color: #080808;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.founder-button:hover {
+    background: #F28C28;
+    color: #080808;
+    transform: translateY(-3px);
+}
+
+/* General profile sections */
+
+.founder-section {
+    margin-top: 35px;
+    padding: 35px;
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 12px;
+}
+
+.founder-section h2 {
+    color: #D4AF37;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.founder-section p {
+    color: #E5E5E5;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* Academic qualifications */
+
+.founder-qualifications {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.qualification-card {
+    padding: 25px;
+    background: #080808;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.qualification-card:hover {
+    transform: translateY(-5px);
+    border-color: #D4AF37;
+}
+
+.qualification-year {
+    display: inline-block;
+    padding: 5px 15px;
+    margin-bottom: 15px;
+    background: #D4AF37;
+    color: #080808;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.qualification-card h3 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.qualification-card h4 {
+    color: #D4AF37;
+    margin-bottom: 12px;
+}
+
+.qualification-card p {
+    color: #CCCCCC;
+}
+
+/* Research section */
+
+.founder-research h3 {
+    color: #D4AF37;
+    margin: 25px 0 15px;
+}
+
+.founder-research ul {
+    padding-left: 25px;
+    color: #EEEEEE;
+    line-height: 2.2;
+}
+
+.founder-research li::marker {
+    color: #D4AF37;
+}
+
+/* Professional experience */
+
+.founder-experience {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.founder-experience article {
+    padding: 22px;
+    background: #080808;
+    border-left: 3px solid #D4AF37;
+    border-radius: 8px;
+}
+
+.founder-experience h3 {
+    color: #D4AF37;
+    margin-bottom: 10px;
+}
+
+.founder-experience h4 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.founder-experience p {
+    font-size: 0.95rem;
+}
+
+/* Technical skills */
+
+.founder-skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.founder-skills span {
+    padding: 12px 18px;
+    background: #080808;
+    color: #D4AF37;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.founder-skills span:hover {
+    background: #D4AF37;
+    color: #080808;
+    transform: translateY(-3px);
+}
+
+/* Vision section */
+
+.founder-vision {
+    text-align: center;
+}
+
+.founder-vision h3 {
+    margin-top: 30px;
+    color: #D4AF37;
+    font-size: 1.6rem;
+}
+
+/* Bottom navigation */
+
+.founder-bottom {
+    display: flex;
+    justify-content: center;
+    padding: 35px 0;
+}
+
+/* Tablet responsiveness */
+
+@media screen and (max-width: 900px) {
+
+    .founder-hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .founder-hero-image img {
+        max-width: 500px;
+        height: 400px;
+        margin: auto;
+    }
+
+    .founder-qualifications,
+    .founder-experience {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 600px) {
+
+    .founder-page {
+        padding: 25px 15px;
+    }
+
+    .founder-hero {
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .founder-hero-image img {
+        height: 320px;
+    }
+
+    .founder-hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .founder-section {
+        padding: 22px 17px;
+    }
+
+    .founder-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .founder-skills {
+        gap: 10px;
+    }
+
+    .founder-skills span {
+        padding: 9px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+/* GOOGLE MAP — ROBOFORGE CONTACT PAGE */
+
+.map {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+    background: #151515;
+}
+
+.map iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 12px;
+}
+
+@media screen and (max-width: 760px) {
+    .map iframe {
+        height: 280px;
+    }
+}
+
+/* ============================================
+   ROBOFORGE TECHNOLOGIES
+   COURSE CATALOGUE AND COURSE DETAILS
+   ============================================ */
+
+/* Course introduction */
+
+.courses-intro {
+    max-width: 900px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.courses-label {
+    color: #D4AF37 !important;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.courses-intro h2 {
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+.courses-intro > p {
+    color: #EEEEEE;
+    line-height: 1.9;
+}
+
+.course-instruction {
+    color: #D4AF37 !important;
+    font-weight: bold;
+}
+
+/* Course gallery */
+
+.robo-courses {
+    padding: 80px 5%;
+    background: #080808;
+}
+
+.robo-courses .courses-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1450px;
+}
+
+/* Course cards */
+
+.course-card {
+    overflow: hidden;
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    border-color: #D4AF37;
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.12);
+}
+
+.course-link {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    color: white;
+}
+
+.course-link:hover {
+    color: white;
+}
+
+.course-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.course-card:hover img {
+    transform: scale(1.04);
+}
+
+.course-card figcaption {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+    text-align: left;
+}
+
+.course-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #D4AF37;
+    font-size: 0.78rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.course-card figcaption strong {
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    font-size: 1.2rem;
+}
+
+.course-card figcaption p {
+    color: #CCCCCC;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.course-explore {
+    margin-top: auto;
+    padding-top: 15px;
+    color: #D4AF37;
+    font-weight: bold;
+}
+
+.course-card:hover .course-explore {
+    color: #F28C28;
+}
+
+/* Course catalogue call to action */
+
+.courses-cta {
+    margin: 50px auto;
+    padding: 55px 25px;
+    max-width: 1200px;
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.courses-cta h2 {
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+.courses-cta p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: #EEEEEE;
+}
+
+.courses-button {
+    display: inline-block;
+    padding: 14px 27px;
+    margin-top: 15px;
+    background: #D4AF37;
+    color: #080808;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.courses-button:hover {
+    background: #F28C28;
+    color: #080808;
+    transform: translateY(-3px);
+}
+
+/* Individual course page */
+
+.course-detail-page {
+    max-width: 1350px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+.course-detail-hero {
+    padding: 55px 25px;
+    margin-bottom: 35px;
+    background: linear-gradient(135deg, #151515, #242016);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.course-detail-hero h1 {
+    color: #D4AF37;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    margin: 15px 0;
+}
+
+.course-detail-hero > p:last-child {
+    color: #EEEEEE;
+}
+
+.course-detail-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 35px;
+}
+
+.course-detail-image {
+    position: sticky;
+    top: 25px;
+}
+
+.course-detail-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+}
+
+.course-overview {
+    padding: 30px;
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 12px;
+}
+
+.course-overview h2 {
+    margin: 30px 0 15px;
+    color: #D4AF37;
+    font-size: 1.5rem;
+}
+
+.course-overview h2:first-of-type {
+    margin-top: 10px;
+}
+
+.course-overview p {
+    color: #EEEEEE;
+    line-height: 1.9;
+}
+
+.course-overview ul {
+    padding-left: 25px;
+    color: #DDDDDD;
+    line-height: 2;
+}
+
+.course-overview li::marker {
+    color: #D4AF37;
+}
+
+.course-audience,
+.course-outcome {
+    margin-top: 30px;
+    padding: 22px;
+    background: #080808;
+    border-left: 3px solid #D4AF37;
+    border-radius: 8px;
+}
+
+.course-audience h2,
+.course-outcome h2 {
+    margin-top: 0;
+}
+
+.course-back {
+    margin: 35px 0;
+    text-align: center;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1000px) {
+
+    .robo-courses .courses-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .course-detail-content {
+        grid-template-columns: 1fr;
+    }
+
+    .course-detail-image {
+        position: static;
+    }
+
+    .course-detail-image img {
+        height: 350px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+
+    .robo-courses {
+        padding: 50px 18px;
+    }
+
+    .robo-courses .courses-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .course-card img {
+        height: 230px;
+    }
+
+    .course-detail-page {
+        padding: 25px 15px;
+    }
+
+    .course-detail-hero {
+        padding: 35px 18px;
+    }
+
+    .course-detail-image img {
+        height: 250px;
+    }
+
+    .course-overview {
+        padding: 22px 17px;
+    }
+
+    .course-overview h2 {
+        font-size: 1.3rem;
+    }
+
+    .courses-cta {
+        margin: 30px 15px;
+        padding: 35px 20px;
+    }
+
+}
+
+/* =========================================
+   ROBOFORGE — FIX COURSE CONTENT CROPPING
+   ========================================= */
+
+.robo-courses .courses-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 28px;
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+.course-card {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card .course-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+}
+
+/* Display full programme images without cropping */
+.course-card img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center;
+    flex-shrink: 0;
+}
+
+/* Remove image zoom */
+.course-card:hover img {
+    transform: none !important;
+}
+
+/* Allow all programme text to display */
+.course-card figcaption {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    padding: 22px;
+}
+
+.course-card figcaption strong,
+.course-card figcaption p {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    white-space: normal !important;
+}
+
+.course-card figcaption p {
+    line-height: 1.8;
+}
+
+.course-card .course-explore {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .robo-courses .courses-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .robo-courses .courses-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============================================
+   ROBOFORGE — COMPLETE COURSE DISPLAY FIX
+   Catalogue + Individual Course Detail Pages
+   ============================================ */
+
+/* COURSE CATALOGUE */
+.robo-courses .courses-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 28px;
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+.course-card {
+    display: flex;
+    flex-direction: column;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: hidden;
+}
+
+.course-card .course-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    height: 100%;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.course-card img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    flex-shrink: 0;
+}
+
+.course-card:hover img {
+    transform: none !important;
+}
+
+.course-card figcaption {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    padding: 22px;
+}
+
+.course-card figcaption strong,
+.course-card figcaption p {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    white-space: normal !important;
+}
+
+.course-card .course-explore {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* INDIVIDUAL COURSE DETAIL PAGE */
+.course-detail-page {
+    width: 100%;
+    max-width: 1350px;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 auto;
+    overflow: visible !important;
+}
+
+.course-detail-hero {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+}
+
+.course-detail-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 35px;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.course-detail-image {
+    position: sticky;
+    top: 25px;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.course-detail-image img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center;
+}
+
+.course-overview {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.course-overview p,
+.course-overview ul,
+.course-overview li {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    white-space: normal !important;
+}
+
+.course-audience,
+.course-outcome {
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* TABLET */
+@media screen and (max-width: 1000px) {
+
+    .robo-courses .courses-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .course-detail-content {
+        grid-template-columns: 1fr;
+    }
+
+    .course-detail-image {
+        position: static;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 600px) {
+
+    .robo-courses .courses-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .course-detail-page {
+        padding: 25px 15px;
+    }
+
+    .course-detail-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .course-detail-image {
+        position: static;
+    }
+
+    .course-overview {
+        padding: 22px 17px;
+    }
+}
+
+/* =====================================================
+   ROBOFORGE TECHNOLOGIES
+   COURSES & PRICING PAGE
+   Black, Gold and White Theme
+   ===================================================== */
+
+/* GOLD THEME VARIABLES */
+
+:root {
+    --gold: #D4AF37;
+    --gold-light: #F1D778;
+    --black: #080808;
+    --black-light: #141414;
+    --black-panel: #1C1C1C;
+    --white: #FFFFFF;
+    --grey: #C5C5C5;
+    --gold-border: rgba(212, 175, 55, 0.35);
+}
+
+/* HEADER */
+
+header {
+    background: #080808;
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+header .logo {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+header nav a {
+    color: var(--white);
+    transition: 0.3s ease;
+}
+
+header nav a:hover {
+    background: rgba(212, 175, 55, 0.12);
+    color: var(--gold);
+}
+
+/* GENERAL FEES PAGE */
+
+.fees-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: var(--black);
+    color: var(--grey);
+}
+
+.fees-page h1,
+.fees-page h2,
+.fees-page h3 {
+    color: var(--white);
+}
+
+.fees-page p {
+    color: var(--grey);
+    line-height: 1.8;
+}
+
+/* HERO SECTION */
+
+.pricing-hero {
+    min-height: 430px;
+    padding: 90px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #29220e 0%, #111111 48%, #080808 100%);
+    border-bottom: 1px solid var(--gold-border);
+}
+
+.pricing-eyebrow {
+    margin-bottom: 15px;
+    color: var(--gold) !important;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.pricing-hero h1 {
+    max-width: 900px;
+    margin-bottom: 22px;
+    color: var(--gold-light);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.2;
+}
+
+.pricing-intro {
+    max-width: 800px;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* BUTTONS */
+
+.fees-page .cta-button,
+.course-details-button,
+.course-enrol-button {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.fees-page .cta-button {
+    background: var(--gold);
+    color: #080808;
+}
+
+.fees-page .cta-button:hover {
+    background: var(--gold-light);
+    color: #080808;
+    transform: translateY(-3px);
+}
+
+/* PRICING INTRODUCTION */
+
+.pricing-introduction {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.pricing-introduction h2 {
+    margin-bottom: 25px;
+    color: var(--gold);
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+}
+
+.pricing-introduction p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 1.05rem;
+}
+
+/* COURSE LIST */
+
+.fee-list {
+    padding: 70px 5%;
+    background: #101010;
+    border-top: 1px solid var(--gold-border);
+    border-bottom: 1px solid var(--gold-border);
+}
+
+.fee-list > h2 {
+    margin-bottom: 15px;
+    color: var(--gold);
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    text-align: center;
+}
+
+.pricing-section-intro {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+/* COURSE GRID */
+
+.fee-grid {
+    display: grid;
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* COURSE CARDS */
+
+.fee-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--black-panel);
+    border: 1px solid var(--gold-border);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.fee-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.13);
+}
+
+/* COURSE IMAGES */
+
+.fee-card > img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* CARD CONTENT */
+
+.fee-card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.course-level {
+    display: inline-block;
+    align-self: flex-start;
+    margin-bottom: 15px;
+    padding: 6px 12px;
+    border: 1px solid var(--gold-border);
+    border-radius: 30px;
+    background: rgba(212, 175, 55, 0.1);
+    color: var(--gold-light);
+    font-size: 0.72rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.fee-card-content h3 {
+    margin-bottom: 15px;
+    color: var(--gold);
+    font-size: 1.35rem;
+}
+
+.fee-card-content p {
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.fee-card-content ul {
+    margin: 0 0 25px;
+    padding-left: 22px;
+    color: var(--grey);
+}
+
+.fee-card-content li {
+    margin-bottom: 9px;
+    line-height: 1.6;
+}
+
+.fee-card-content li::marker {
+    color: var(--gold);
+}
+
+/* COURSE PRICES */
+
+.course-pricing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    margin-bottom: 18px;
+    padding: 16px;
+    border: 1px solid var(--gold-border);
+    border-radius: 7px;
+    background: #101010;
+}
+
+.course-pricing span {
+    color: var(--grey);
+    font-weight: bold;
+}
+
+.course-pricing strong {
+    color: var(--gold);
+    font-size: 1.8rem;
+}
+
+/* COURSE BUTTONS */
+
+.course-details-button,
+.course-enrol-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.course-details-button {
+    border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--gold);
+}
+
+.course-details-button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.course-enrol-button {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.course-enrol-button:hover {
+    background: var(--gold-light);
+    color: var(--black);
+}
+
+/* PRICING TABLE */
+
+.fee-table-section {
+    padding: 75px 6%;
+    background: var(--black);
+}
+
+.fee-table-section h2 {
+    margin-bottom: 15px;
+    color: var(--gold);
+    font-size: 2rem;
+    text-align: center;
+}
+
+.fee-table-section > p {
+    text-align: center;
+}
+
+.fee-table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 35px auto;
+    border-collapse: collapse;
+    background: var(--black-panel);
+}
+
+.fee-table th,
+.fee-table td {
+    padding: 17px 20px;
+    border: 1px solid #393939;
+    text-align: left;
+}
+
+.fee-table th {
+    background: #2B2410;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.fee-table td {
+    color: var(--white);
+}
+
+.fee-table tbody tr:nth-child(even) {
+    background: #242424;
+}
+
+.fee-table tbody tr:hover {
+    background: #302916;
+}
+
+.fee-table td:last-child {
+    color: var(--gold-light);
+    font-weight: bold;
+}
+
+.pricing-note {
+    max-width: 900px;
+    margin: 20px auto 0;
+    font-size: 0.9rem;
+}
+
+/* BENEFITS SECTION */
+
+.pricing-benefits {
+    padding: 75px 6%;
+    background: #111111;
+    border-top: 1px solid var(--gold-border);
+}
+
+.pricing-benefits > h2 {
+    margin-bottom: 40px;
+    color: var(--gold);
+    font-size: 2rem;
+    text-align: center;
+}
+
+.benefits-grid {
+    display: grid;
+    max-width: 1200px;
+    margin: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.benefits-grid article {
+    padding: 30px 25px;
+    border: 1px solid var(--gold-border);
+    border-radius: 10px;
+    background: var(--black-panel);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.benefits-grid article:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.benefits-grid h3 {
+    margin-bottom: 15px;
+    color: var(--gold);
+}
+
+.benefits-grid p {
+    margin-bottom: 0;
+}
+
+/* FINAL CALL TO ACTION */
+
+.fees-page .class-booking {
+    padding: 75px 25px;
+    background: linear-gradient(135deg, #211b0b, #080808);
+    border-top: 1px solid var(--gold-border);
+    text-align: center;
+}
+
+.class-booking h2 {
+    margin-bottom: 20px;
+    color: var(--gold-light);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.class-booking p {
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    border-top: 3px solid var(--gold);
+}
+
+footer p {
+    color: var(--grey);
+}
+
+.socialmedia a {
+    border: 1px solid var(--gold-border);
+    background: #151515;
+}
+
+.socialmedia a:hover {
+    border-color: var(--gold);
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 1000px) {
+
+    .fee-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 650px) {
+
+    .pricing-hero {
+        min-height: 400px;
+        padding: 65px 22px;
+    }
+
+    .pricing-hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .pricing-introduction,
+    .fee-list,
+    .fee-table-section,
+    .pricing-benefits {
+        padding: 50px 20px;
+    }
+
+    .fee-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fee-card > img {
+        height: 220px;
+    }
+
+    .fee-card-content {
+        padding: 22px;
+    }
+
+    .fee-table-section {
+        overflow-x: auto;
+    }
+
+    .fee-table {
+        min-width: 600px;
+    }
+
+    .course-pricing strong {
+        font-size: 1.6rem;
+    }
+}
+
+/* SMALL PHONES */
+
+@media screen and (max-width: 380px) {
+
+    .pricing-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .fee-card-content {
+        padding: 17px;
+    }
+
+    .fee-card > img {
+        height: 190px;
+    }
+
+    .course-pricing {
+        padding: 12px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+.fees-page a:focus-visible {
+    outline: 3px solid var(--gold-light);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   ROBOFORGE - COURSES & PRICING IMAGE FIX
+   ========================================= */
+
+.fees-page .fee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+    width: 100%;
+}
+
+.fees-page .fee-card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height: auto;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.fees-page .fee-card > img {
+    display: block;
+    position: static;
+    width: 100%;
+    height: 250px;
+    min-height: 250px;
+    max-height: 250px;
+    object-fit: contain;
+    object-position: center;
+    background: #0b1d30;
+    margin: 0;
+    padding: 8px;
+}
+
+.fees-page .fee-card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    position: relative;
+    height: auto;
+    min-height: 0;
+    padding: 22px;
+    overflow: visible;
+}
+
+.fees-page .fee-card-content h3 {
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.fees-page .fee-card-content p {
+    line-height: 1.7;
+    overflow: visible;
+}
+
+.fees-page .fee-card-content ul {
+    padding-left: 22px;
+    margin-bottom: 20px;
+}
+
+.fees-page .fee-card-content li {
+    margin-bottom: 8px;
+}
+
+.fees-page .course-pricing {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .fees-page .fee-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .fees-page .fee-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fees-page .fee-card > img {
+        height: 230px;
+        min-height: 230px;
+        max-height: 230px;
+    }
+
+    .fees-page .fee-card-content {
+        padding: 18px;
+    }
+}
+
+/* =====================================================
+   ROBOFORGE TECHNOLOGIES - PROFESSIONAL HOME PAGE
+   Black, Gold and White Theme
+   ===================================================== */
+
+/* HOME PAGE GENERAL */
+
+.home-page {
+    width: 100%;
+    overflow: hidden;
+    background: #080b10;
+}
+
+/* HERO SECTION */
+
+.home-page .home-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 620px;
+    overflow: hidden;
+    background: #080b10;
+    isolation: isolate;
+}
+
+.home-page .home-hero > img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.home-page .home-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, 0.94) 0%,
+            rgba(0, 0, 0, 0.78) 45%,
+            rgba(0, 0, 0, 0.18) 100%);
+}
+
+.home-page .hero-message {
+    position: relative;
+    width: 90%;
+    max-width: 850px;
+    margin: 0;
+    padding: 70px 7%;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    text-align: left;
+    transform: none;
+}
+
+.hero-tag,
+.section-tag {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #d4af37;
+    font-size: 0.82rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.home-page .hero-message h1 {
+    max-width: 780px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.15;
+}
+
+.home-page .hero-message p {
+    max-width: 650px;
+    margin-bottom: 30px;
+    color: #e1e1e1;
+    font-size: 1.12rem;
+    line-height: 1.9;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.home-page .cta-button,
+.home-page .secondary-button {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.home-page .cta-button {
+    background: #d4af37;
+    color: #080b10;
+    border: 2px solid #d4af37;
+}
+
+.home-page .cta-button:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #080b10;
+    transform: translateY(-3px);
+}
+
+.home-page .secondary-button {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.home-page .secondary-button:hover {
+    background: #ffffff;
+    color: #080b10;
+    transform: translateY(-3px);
+}
+
+/* INTRODUCTION SECTION */
+
+.home-page .home-intro {
+    max-width: 1450px;
+    margin: auto;
+    padding: 90px 5%;
+}
+
+.section-heading {
+    max-width: 850px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 22px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.25;
+}
+
+.section-heading > p {
+    color: #bfc5ce;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+/* FEATURE GRID */
+
+.home-page .home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.home-page .home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    min-width: 0;
+    overflow: hidden;
+    padding: 0;
+    background: #111720;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.home-page .home-content:hover {
+    transform: translateY(-7px);
+    border-color: #d4af37;
+}
+
+.home-page .home-content > img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    min-height: 300px;
+    max-height: 300px;
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+.home-content-text {
+    flex: 1;
+    padding: 28px;
+}
+
+.feature-number {
+    display: block;
+    margin-bottom: 12px;
+    color: #d4af37;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.home-page .home-content h3 {
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+}
+
+.home-page .home-content p {
+    margin-bottom: 0;
+    color: #bfc5ce;
+    line-height: 1.8;
+}
+
+/* SERVICES SECTION */
+
+.home-services {
+    padding: 90px 5%;
+    background: #10151d;
+}
+
+.home-services .section-heading {
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.service-item {
+    padding: 35px 28px;
+    background: #171e29;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.service-item:hover {
+    border-color: #d4af37;
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 25px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.service-item h3 {
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-size: 1.25rem;
+}
+
+.service-item p {
+    margin-bottom: 0;
+    color: #bfc5ce;
+    line-height: 1.8;
+}
+
+/* FINAL CALL TO ACTION */
+
+.home-cta {
+    max-width: 1150px;
+    margin: 90px auto;
+    padding: 65px 35px;
+    background: linear-gradient(135deg, #171e29, #0b1018);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.home-cta h2 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.home-cta > p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: #bfc5ce;
+    line-height: 1.9;
+}
+
+.home-cta .hero-buttons {
+    justify-content: center;
+}
+
+/* HOME PAGE HEADER ACTIVE LINK */
+
+header nav a.active {
+    color: #d4af37;
+    border-bottom: 2px solid #d4af37;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px 5%;
+    background: #05080d;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+footer p {
+    margin: 0;
+    color: #bfc5ce;
+}
+
+footer .socialmedia {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .socialmedia img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+footer .socialmedia img:hover {
+    transform: scale(1.15);
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .home-page .home-hero {
+        min-height: 550px;
+    }
+
+    .home-page .home-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-page .home-content > img {
+        height: 250px;
+        min-height: 250px;
+        max-height: 250px;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .home-page .home-hero {
+        min-height: 580px;
+    }
+
+    .home-page .home-hero::after {
+        background: rgba(0, 0, 0, 0.75);
+    }
+
+    .home-page .hero-message {
+        width: 100%;
+        padding: 40px 7%;
+    }
+
+    .home-page .hero-message h1 {
+        font-size: 2.5rem;
+    }
+
+    .home-page .hero-message p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-page .cta-button,
+    .home-page .secondary-button {
+        width: 100%;
+    }
+
+    .home-page .home-intro {
+        padding: 65px 6%;
+    }
+
+    .home-page .home-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .home-page .home-content > img {
+        height: 240px;
+        min-height: 240px;
+        max-height: 240px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-services {
+        padding: 65px 6%;
+    }
+
+    .home-cta {
+        margin: 55px 5%;
+        padding: 45px 22px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+/* FINAL FIX - HOMEPAGE IMAGES */
+
+.home-page .home-content > img {
+    width: 100%;
+    height: 320px;
+    min-height: 0;
+    max-height: none;
+    padding: 12px;
+    object-fit: contain;
+    object-position: center;
+    background: #080b10;
+}
+
+@media (max-width: 900px) {
+    .home-page .home-content > img {
+        height: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-page .home-content > img {
+        height: 260px;
+    }
+}
+
+/* FINAL FIX - HOMEPAGE HERO BACKGROUND IMAGE */
+
+.home-page .home-hero {
+    height: auto;
+    min-height: 620px;
+    background-color: #080b10;
+}
+
+.home-page .home-hero > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+@media (max-width: 600px) {
+    .home-page .home-hero {
+        min-height: 500px;
+    }
+}
+
+/* ROBOFORGE HERO IMAGE - FULL WIDTH FIX */
+
+.home-page .home-hero {
+    position: relative;
+    width: 100%;
+    min-height: 620px;
+    height: 620px;
+    overflow: hidden;
+    background: #080b10;
+}
+
+.home-page .home-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .home-page .home-hero {
+        height: 520px;
+        min-height: 520px;
+    }
+
+    .home-page .home-hero > img {
+        object-position: center center;
+    }
+}
+
+/* ROBOFORGE HOMEPAGE HERO - RESPONSIVE IMAGE */
+
+.home-page .home-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: auto;
+    min-height: 620px;
+    overflow: hidden;
+    background-color: #080b10;
+    isolation: isolate;
+}
+
+/* Background image */
+.home-page .home-hero > img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* Dark overlay for readable text */
+.home-page .home-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, 0.88) 0%,
+            rgba(0, 0, 0, 0.65) 45%,
+            rgba(0, 0, 0, 0.12) 100%);
+}
+
+/* Hero text and buttons */
+.home-page .hero-message {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 850px;
+    margin: 0;
+    padding: 80px 7%;
+    background: transparent;
+    color: #ffffff;
+}
+
+.home-page .hero-message h1 {
+    max-width: 750px;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.12;
+    margin-bottom: 22px;
+    color: #ffffff;
+}
+
+.home-page .hero-message p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #ffffff;
+}
+
+/* Mobile display */
+@media (max-width: 768px) {
+    .home-page .home-hero {
+        min-height: 520px;
+    }
+
+    .home-page .home-hero > img {
+        object-position: center center;
+    }
+
+    .home-page .hero-message {
+        padding: 65px 6%;
+    }
+
+    .home-page .hero-message h1 {
+        font-size: clamp(2.2rem, 8vw, 3.2rem);
+    }
+}
+
+@media (max-width: 480px) {
+    .home-page .home-hero {
+        min-height: 480px;
+    }
+
+    .home-page .hero-message {
+        padding: 50px 22px;
+    }
 }

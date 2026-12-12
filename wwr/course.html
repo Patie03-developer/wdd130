@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore practical engineering, programming, robotics and automation training programmes at RoboForge Technologies.">
+
+    <title>Course Details | RoboForge Technologies</title>
+
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+
+    <header>
+
+        <img class="logo" src="images/roboforg-logo.jpg" alt="RoboForge Technologies Logo">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="fees.html" class="active">Courses and Pricing</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main class="course-detail-page">
+
+        <section class="course-detail-hero">
+
+            <p class="courses-label">ROBOFORGE LEARNING ACADEMY</p>
+
+            <h1 id="course-title">Explore Our Courses</h1>
+
+            <p id="course-subtitle">
+                Practical technology education for tomorrow's engineers.
+            </p>
+
+        </section>
+
+
+        <section class="course-detail-content">
+
+            <div class="course-detail-image">
+                <img id="course-image" src="images/python-beginner.jpg" alt="RoboForge training programme">
+            </div>
+
+            <div class="course-overview" id="course-overview">
+
+                <span class="course-category" id="course-category">
+                    PROGRAMMING
+                </span>
+
+                <h2>About This Programme</h2>
+
+                <p id="course-description"></p>
+
+                <h2>What You Will Learn</h2>
+
+                <ul id="course-topics"></ul>
+
+                <h2>Practical Projects</h2>
+
+                <ul id="course-projects"></ul>
+
+                <h2>Skills You Will Develop</h2>
+
+                <ul id="course-skills"></ul>
+
+                <div class="course-audience">
+
+                    <h2>Who Should Enrol?</h2>
+
+                    <p id="course-audience"></p>
+
+                </div>
+
+                <div class="course-outcome">
+
+                    <h2>Learning Outcome</h2>
+
+                    <p id="course-outcome"></p>
+
+                </div>
+
+                <a href="contact.html" class="courses-button">
+                    Enquire About This Course
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <div class="course-back">
+
+            <a href="about.html" class="founder-read-more">
+                ← Back to All Courses
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 RoboForge Technologies |
+            Blessing Michael Muzira
+        </p>
+
+        <nav class="socialmedia">
+
+            <a href="https://www.facebook.com/blessing.muzy.muziraa">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+
+            <a href="https://twitter.com">
+                <img src="images/twitter.png" alt="Twitter">
+            </a>
+
+        </nav>
+
+    </footer>
+
+
+    <!-- COURSE INFORMATION -->
+
+    <script>
+
+        const courses = {
+
+            python: {
+
+                title: "Python Programming",
+                subtitle: "From your first line of code to practical software development.",
+                category: "PROGRAMMING",
+                image: "images/python-beginner.jpg",
+
+                description:
+                    "Develop a strong foundation in Python programming. This programme introduces learners to programming concepts and gradually builds their ability to create practical applications using one of the world's most widely used programming languages.",
+
+                topics: [
+                    "Introduction to Python and programming environments",
+                    "Variables, data types and operators",
+                    "Input and output operations",
+                    "Conditional statements and decision making",
+                    "Loops and iterative programming",
+                    "Functions and modular programming",
+                    "Lists, tuples, dictionaries and sets",
+                    "File handling and exception management",
+                    "Introduction to object-oriented programming",
+                    "Working with Python libraries and packages"
+                ],
+
+                projects: [
+                    "Build a simple calculator",
+                    "Develop a student grading system",
+                    "Create an interactive quiz application",
+                    "Build a personal expense tracker",
+                    "Develop a basic inventory management application"
+                ],
+
+                skills: [
+                    "Logical and computational thinking",
+                    "Problem solving",
+                    "Writing and debugging Python code",
+                    "Developing small software applications"
+                ],
+
+                audience:
+                    "Beginners, students, aspiring software developers, engineers and anyone interested in learning programming. No previous programming experience is required.",
+
+                outcome:
+                    "Learners will be able to write Python programmes, solve basic computational problems and develop functional applications independently."
+
+            },
+
+
+            oop: {
+
+                title: "Object-Oriented Programming",
+                subtitle: "Design structured, reusable and maintainable software.",
+
+                category: "SOFTWARE DEVELOPMENT",
+                image: "images/object-oriented-programming.jpg",
+
+                description:
+                    "Learn the principles of object-oriented programming and how they are used to develop structured software systems. The programme introduces the concepts of classes, objects, inheritance, encapsulation and polymorphism through practical programming exercises.",
+
+                topics: [
+                    "Introduction to object-oriented programming",
+                    "Classes and objects",
+                    "Attributes and methods",
+                    "Constructors and object initialization",
+                    "Encapsulation and data protection",
+                    "Inheritance and code reuse",
+                    "Polymorphism and method overriding",
+                    "Abstraction and interfaces",
+                    "Composition and object relationships",
+                    "Basic software design principles"
+                ],
+
+                projects: [
+                    "Develop a student management system",
+                    "Build a banking application",
+                    "Create an employee management system",
+                    "Develop a library management application"
+                ],
+
+                skills: [
+                    "Software architecture fundamentals",
+                    "Reusable code development",
+                    "Object-oriented problem solving",
+                    "Application design and maintenance"
+                ],
+
+                audience:
+                    "Learners with basic programming knowledge who want to progress towards structured software development.",
+
+                outcome:
+                    "Learners will understand how to design and implement object-oriented applications using classes, objects and core OOP principles."
+
+            },
+
+
+            web: {
+
+                title: "Full-Stack Web Development",
+                subtitle: "Design, develop and deploy modern web applications.",
+
+                category: "WEB TECHNOLOGIES",
+                image: "images/front-web-development.jpg",
+
+                description:
+                    "Explore the complete web development process, from designing attractive web interfaces to building the server-side functionality that powers modern websites and applications.",
+
+                topics: [
+                    "Introduction to web technologies",
+                    "HTML5 and semantic webpage structure",
+                    "CSS3, styling and responsive layouts",
+                    "JavaScript programming fundamentals",
+                    "DOM manipulation and interactive websites",
+                    "Forms and user input validation",
+                    "Introduction to frontend frameworks",
+                    "Backend development fundamentals",
+                    "Working with databases",
+                    "APIs and client-server communication",
+                    "Website deployment and hosting",
+                    "Web security fundamentals"
+                ],
+
+                projects: [
+                    "Build a professional company website",
+                    "Create an interactive registration form",
+                    "Develop a responsive business landing page",
+                    "Build a database-driven application",
+                    "Create a complete portfolio website"
+                ],
+
+                skills: [
+                    "Frontend development",
+                    "Backend development fundamentals",
+                    "Responsive web design",
+                    "Database integration",
+                    "Web application development"
+                ],
+
+                audience:
+                    "Beginners, students, entrepreneurs and aspiring web developers interested in building professional websites and web applications.",
+
+                outcome:
+                    "Learners will understand the full-stack development process and be able to build and publish functional web projects."
+
+            },
+
+
+            robotics: {
+
+                title: "Robotics and ROS 2",
+                subtitle: "Design, simulate and control intelligent robotic systems.",
+
+                category: "ROBOTICS AND AUTOMATION",
+                image: "images/ros2-robotic-arms.jpg",
+
+                description:
+                    "Discover the engineering principles behind modern robotic systems. This programme introduces learners to robotic design, simulation, control and programming, with practical exposure to the Robot Operating System 2 (ROS 2) ecosystem.",
+
+                topics: [
+                    "Introduction to robotics and robotic systems",
+                    "Robot anatomy and mechanical configurations",
+                    "Degrees of freedom and robotic joints",
+                    "Coordinate frames and transformations",
+                    "Forward and inverse kinematics",
+                    "Introduction to ROS 2 architecture",
+                    "ROS 2 nodes, topics and services",
+                    "Robot modelling using URDF and Xacro",
+                    "Robot simulation using Gazebo",
+                    "Visualisation using RViz",
+                    "Motion planning and robotic manipulation",
+                    "Introduction to sensor integration"
+                ],
+
+                projects: [
+                    "Develop a simulated robotic manipulator",
+                    "Create a ROS 2 publisher and subscriber system",
+                    "Model a robotic arm using URDF",
+                    "Simulate robotic movement in Gazebo",
+                    "Control a robotic arm using ROS 2"
+                ],
+
+                skills: [
+                    "Robotic modelling and simulation",
+                    "ROS 2 programming",
+                    "Kinematics fundamentals",
+                    "Robot control and manipulation",
+                    "Engineering problem solving"
+                ],
+
+                audience:
+                    "Engineering students, robotics enthusiasts, programmers and aspiring robotics engineers. Basic Python and mathematics knowledge is beneficial.",
+
+                outcome:
+                    "Learners will gain practical foundations in robotic modelling, simulation and ROS 2-based robot development."
+
+            },
+
+
+            agv: {
+
+                title: "Automated Guided Vehicles",
+                subtitle: "Explore intelligent mobile robotics and industrial automation.",
+
+                category: "INDUSTRIAL AUTOMATION",
+                image: "images/automated-guided-vehicles.jpg",
+
+                description:
+                    "Understand the technologies behind Automated Guided Vehicles (AGVs) and their role in modern industrial environments. Explore mobile robot systems, navigation, sensors and automation principles through practical engineering activities.",
+
+                topics: [
+                    "Introduction to industrial mobile robotics",
+                    "AGV architecture and components",
+                    "Mobile robot mechanical configurations",
+                    "Motors and motor control fundamentals",
+                    "Sensors and obstacle detection",
+                    "Basic navigation principles",
+                    "Path planning and route following",
+                    "Introduction to autonomous navigation",
+                    "Industrial communication fundamentals",
+                    "Safety considerations in mobile robotics",
+                    "AGV applications in manufacturing and logistics"
+                ],
+
+                projects: [
+                    "Design a basic mobile robot concept",
+                    "Develop an obstacle detection system",
+                    "Create a line-following mobile robot",
+                    "Simulate a basic AGV navigation system"
+                ],
+
+                skills: [
+                    "Mobile robotics fundamentals",
+                    "Sensor integration",
+                    "Motor control",
+                    "Automation system design",
+                    "Industrial robotics concepts"
+                ],
+
+                audience:
+                    "Engineering students, automation technicians, robotics enthusiasts and individuals interested in smart manufacturing and industrial logistics.",
+
+                outcome:
+                    "Learners will understand AGV architecture, navigation principles and the engineering technologies used in automated mobile systems."
+
+            }
+
+        };
+
+
+        // Identify the selected course from the URL.
+
+        const parameters = new URLSearchParams(window.location.search);
+
+        const selectedCourse = parameters.get("course");
+
+        const course = courses[selectedCourse];
+
+
+        // Display the selected course.
+
+        if (course) {
+
+            document.title = course.title + " | RoboForge Technologies";
+
+            document.getElementById("course-title").textContent =
+                course.title;
+
+            document.getElementById("course-subtitle").textContent =
+                course.subtitle;
+
+            document.getElementById("course-category").textContent =
+                course.category;
+
+            document.getElementById("course-image").src =
+                course.image;
+
+            document.getElementById("course-image").alt =
+                course.title;
+
+            document.getElementById("course-description").textContent =
+                course.description;
+
+            document.getElementById("course-audience").textContent =
+                course.audience;
+
+            document.getElementById("course-outcome").textContent =
+                course.outcome;
+
+
+            // Display course topics, projects and skills.
+
+            function displayList(elementId, items) {
+
+                const list = document.getElementById(elementId);
+
+                items.forEach(function (item) {
+
+                    const listItem = document.createElement("li");
+
+                    listItem.textContent = item;
+
+                    list.appendChild(listItem);
+
+                });
+
+            }
+
+
+            displayList("course-topics", course.topics);
+
+            displayList("course-projects", course.projects);
+
+            displayList("course-skills", course.skills);
+
+
+        } else {
+
+            document.getElementById("course-title").textContent =
+                "Course Not Found";
+
+            document.getElementById("course-subtitle").textContent =
+                "Please return to our course catalogue and select a programme.";
+
+            document.getElementById("course-overview").style.display =
+                "none";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
